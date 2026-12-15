@@ -3,6 +3,6 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://pages-url.invalid/sitemap_index.xml
+Sitemap: https://nagad-88.github.io/nagad88/sitemap_index.xml
 # ---------------------------
 # END YOAST BLOCK
